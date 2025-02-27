@@ -1,0 +1,1 @@
+Docker containers are an isolation sandbox without mapping file system elements from the host (the computer running the docker container) and virtual environment (inside the docker container).
